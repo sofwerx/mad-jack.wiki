@@ -1,6 +1,6 @@
 # ﻿Baseline Sequencing
 
-The purpose of baseline sequencing was to establish a routine inside the Safehouse. 
+The purpose of baseline sequencing is to generate a set of data that represents the routine of normal entry into the Safehouse. 
 
 For example, when you get home from work, it may be dark. When you unlock your door, you drop your keys in the same place and turn on the lights. You walk straight to your bedroom and kick off your shoes and change into your jammies. Routine. 
 
