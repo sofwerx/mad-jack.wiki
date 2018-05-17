@@ -12,4 +12,50 @@ The placement of the cameras focuses on four of the six rooms and corridors:
 
 __Insert Picture Here__
 
-The surveillance feed (live and archive) can be best viewed by a number of methods. 
+The surveillance feed (live and archive) can be best viewed by a number of methods.
+
+## Android/iOS Device
+
+__Insert Picture Here Google Play Store "Night Owl HD"__
+
+1. Search "Night Owl HD" and install
+
+2. Open Application and tap "Device Manager." In the top right-hand corner, tap "Add."
+
+3. It is best installed under IP/Domain under Login Type. This can be found in the DVR under setup. [Hover the cursor near the center bottom and a menu will pop-up. Click Settings and login. To access the DVR's IP, General > Network > Main. Media Port is default "9000." Enter your credentials and click Save.]
+
+__Insert Picture Here "Network IP Address"__
+
+__Insert Picture Here "Night Owl HD Application"__
+
+##### You must be connected to the same local network as the Night Owl DVR.
+
+Night Owl HD App has the capability of live view, saving video, and remote playback.
+
+##Microsoft Windows setup for remote access for Night Owl
+
+1. Go to: https://nightowlsp.zendesk.com/hc/en-us/articles/209508928-Remote-Viewing-PC-Software-Downloads
+
+__Insert Picture Here "Night Owl Download Support Page"__
+
+2. Click and Save "Night Owl View (PC)" for Windows.
+*For Mac, please go to https://nightowlsp.zendesk.com/hc/en-us/articles/212897637-Remote-Viewing-MAC-Software-Downloads*
+
+3. Open the file and follow commands.
+
+__Insert Picture Here "Installing Nightowl View on Windows PC"__
+
+(a) Choose your directory
+
+__Insert Picture Here "Will vary upon Windows system directory configuration__
+
+(b) Ready to install
+
+__Insert Picture Here "Figure 7"__
+
+4. After installation has finished, Nightowl View will launch.
+
+__Insert Picture Here "Nightowl View Login"
+
+##### Nightowl View cannot be used on a Linux system.
+ 
