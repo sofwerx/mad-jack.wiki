@@ -23,7 +23,7 @@ Step 3: It is best installed under IP/Domain under Login Type. This can be found
 
 Night Owl HD App has the capability of live view, saving video, and remote playbakc.
 
-## Microsoft Windows setup for remote access for Night Owl.
+### Microsoft Windows setup for remote access for Night Owl.
 
 Step 1: Go to: https://nightowlsp.zendesk.com/hc/en-us/articles/209508928-Remote-Viewing-PC-Software-Downloads
 
