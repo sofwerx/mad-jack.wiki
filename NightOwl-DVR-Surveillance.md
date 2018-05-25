@@ -26,4 +26,21 @@ Night Owl HD App has the capability of live view, saving video, and remote playb
 
 Step 1: Go to: https://nightowlsp.zendesk.com/hc/en-us/articles/209508928-Remote-Viewing-PC-Software-Downloads
 
-Step 2: Click and Save "Night Owl View (PC)" for Windows. 
+Step 2: Click and Save "Night Owl View (PC)" for Windows.
+
+** For Mac, please go to https://nightowlsp.zendesk.com/hc/en-us/articles/212897637-Remote-Viewing-MAC-Software-Downloads
+
+Step 3: Open the file and follow commands
+
+Step 3a: Choose your directory
+
+Step 3b: Ready to Install
+
+Step 4: After installation has finished, Nightowl View will launch.
+
+Step 5: Server Login
+-Type:Server
+-Server: (user defined)
+
+##### Nightowl View cannot be used on a Linux system.
+ 
