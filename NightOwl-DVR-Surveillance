@@ -21,3 +21,7 @@ __Insert Figure 2 Here "Google Play Store 'Night Owl HD'"
 - Step 1: Search "Night Owl HD" and Install
 
 - Step 2: Open Application and tap "Device Manager." In the top right hand corner, tap "Add."
+
+- Step 3: It is best installed under IP/Domain under Login Type. This can be found in the DVR under setup. [Hover the cursor near the center bottom and a menu will pop up. Click Settings and login. To access the DVR’s IP, General > Network > Main. Media Port is default “9000”. Enter your credentials and click “Save.”
+
+
