@@ -24,7 +24,7 @@ The surveillance feed (live and archive) can be best viewed by a number of metho
 
 Night Owl HD App has the capability of live view, saving video, and remote playback.
 
-###Microsoft Windows setup for remote access for Night Owl
+### Microsoft Windows setup for remote access for Night Owl
 
 1. Go to: https://nightowlsp.zendesk.com/hc/en-us/articles/209508928-Remote-Viewing-PC-Software-Downloads
 
