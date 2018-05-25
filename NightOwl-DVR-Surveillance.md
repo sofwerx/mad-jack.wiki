@@ -8,9 +8,10 @@ The second room: Channel 2 Camera; Light/Temperature sensor
 The second hallway: Channel 3 Camera; Nerf Gun
 The third room: Channel 4 Camera; Manny Kin
 
+![Figure 1: Vantage point from NightOwl](mad-jack/NightOwl Figure 1.png)
 The surveillance feed (live and archive) can be best viewed by a number of methods:
 
-## Android/iOS Device
+### Android/iOS Device
 
 Step 1: Search “Night Owl HD” and install
 
