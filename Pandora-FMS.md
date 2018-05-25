@@ -39,3 +39,12 @@ The System requirements for each Linux Machine will differ depending on OS.
 Step 1: Go to https://sourceforge.net/projects/pandora/files/Pandora%20FMS%207.0NG/721/Debian_Ubuntu/ 
 
 Step 2: Install Pandora FMS Agent
+
+Step 3: Click "Keep"
+
+Step 4: Install the Agent through __Eddy__.
+
+Step 5: Find the File ```pandora_agent.conf``` The Range directory for this file is ```home/etc/pandora```
+
+``` $ cd home/etc/pandora/
+$ sudo vi pandora_agent.conf```
