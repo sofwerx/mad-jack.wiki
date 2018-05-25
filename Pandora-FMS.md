@@ -46,5 +46,30 @@ Step 4: Install the Agent through __Eddy__.
 
 Step 5: Find the File ```pandora_agent.conf``` The Range directory for this file is ```home/etc/pandora```
 
-``` $ cd home/etc/pandora/
-$ sudo vi pandora_agent.conf```
+$ cd home/etc/pandora/
+$ sudo vi pandora_agent.conf
+
+When you enter the vim editor for pandora_agent.conf, there are a few formatting edits that need to be completed to connect to your Pandora FMS server. On workstation rangecontrol0, the server_ip needs to be inserted and the rand_name line needs to be deleted.
+
+With the blinking cursor, you should scroll down to ```server_ip``` and type ```i```. This will turn the cursor into edit mode. The Range's Pandora FMS Server connects to ```console.brangepandora.devwerx.org```
+
+Press <esc> to exit insert mode.
+
+Scroll down further to:
+```If set to __ rand __ the agent will generate a random name``` delete (```d```) the line ```rand_name```. The correct formatting should look like this.
+
+Press <esc> to exit delete mode.
+
+To exit the vim editor, type ```:wq!``` and <enter> and it will return you to the command line.
+
+Step 6: Next, you must enable the daemon to star the Pandora FMS agent. In the same folder, ```home/etc/pandora, type this command: 
+
+$ sudo systemctl start pandora_agent_daemon.service
+$ sudo systemctl enable pandora_agent_daemon.service
+$ sudo systemctl status pandora_agent_daemon.service.
+
+Step 7: The final command to verify a working Pandora FMS agent: 
+
+$ sudo tail -f /var/log/pandora/pandora_agent.log
+
+Conclusion: When completing these commands, the computer will now be conneccted to the Pandora FMS Server and you should be able to view the Agent Details in the Pandora FMS Console.
