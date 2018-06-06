@@ -13,9 +13,20 @@
 * [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Installation)
 * [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Operation)
 ## Physical
-* [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Physical-Overview)
-* [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Physical-Installation)
-* [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Physical-Operation)
+* [Communication Protocols](https://github.com/gc-intern/mad-jack/wiki/Communication-Protocols)
+* [Device Overview](https://github.com/gc-intern/mad-jack/wiki/Device-Overview)
+* [Software Overview](https://github.com/gc-intern/mad-jack/wiki/Software-Overview)
+* [Hardware Requirements](https://github.com/gc-intern/mad-jack/wiki/Hardware-Requirements)
+* [Setup](https://github.com/gc-intern/mad-jack/wiki/Setup)
+  * [1. Environment](https://github.com/gc-intern/mad-jack/wiki/Environment)
+  * [2. Domoticz](https://github.com/gc-intern/mad-jack/wiki/Domoticz)
+  * [3. Z-Wave Device Installation](https://github.com/gc-intern/mad-jack/wiki/Z-Wave-Device-Installation)
+  * [4. Smart Lock Installation](https://github.com/gc-intern/mad-jack/wiki/Smart-Lock-Installation)
+  * [5. Wi-Fi Device Installation](https://github.com/gc-intern/mad-jack/wiki/Wi-Fi-Devices)
+  * [6. Logging and Data Push](https://github.com/gc-intern/mad-jack/wiki/Logging-and-Data-Push)
+* [References](https://github.com/gc-intern/mad-jack/wiki/References)
+
+
 ## SCADA/ICS
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-SCADA_ICS-Overview)
 * [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-SCADA_ICS-Installation)
