@@ -63,13 +63,13 @@ Press <esc> to exit delete mode.
 To exit the vim editor, type ```:wq!``` and <enter> and it will return you to the command line.
 
 Step 6: Next, you must enable the daemon to star the Pandora FMS agent. In the same folder, ```home/etc/pandora, type this command: 
-
+```
 $ sudo systemctl start pandora_agent_daemon.service
 $ sudo systemctl enable pandora_agent_daemon.service
 $ sudo systemctl status pandora_agent_daemon.service.
-
+```
 Step 7: The final command to verify a working Pandora FMS agent: 
-
+```
 $ sudo tail -f /var/log/pandora/pandora_agent.log
-
+```
 Conclusion: When completing these commands, the computer will now be conneccted to the Pandora FMS Server and you should be able to view the Agent Details in the Pandora FMS Console.
