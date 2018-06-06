@@ -10,7 +10,7 @@ The placement of the cameras focuses on four of the six rooms and corridors:
 - The second hallway: Channel 3 Camera; Nerf Gun
 - The third room: Channel 4 Camera; Manny Kin
 
-[images/NightOwl Figure 1.png]
+![]([[images/NightOwl_Figure_1.png]])
 
 The surveillance feed (live and archive) can be best viewed by a number of methods.
 
