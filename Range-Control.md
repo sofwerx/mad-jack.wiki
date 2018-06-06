@@ -9,18 +9,25 @@ The placement of the cameras focuses on four of the six rooms and corridors:
 - The second room: Channel 2 Camera; Light/Temperature sensor
 - The second hallway: Channel 3 Camera; Nerf Gun
 - The third room: Channel 4 Camera; Manny Kin
-
-![](github.com/images/NightOwl_Figure_1.png)
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%201.png =250x250)
 
 The surveillance feed (live and archive) can be best viewed by a number of methods.
 
 ### Android/iOS Device
+
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Application%20Download%20Android.jpg)
 
 1. Search "Night Owl HD" and Install
 
 2. Open Application and tap "Device Manager." In the top right-hand corner, tap "Add."
 
 3. It is best installed under IP/Domain under Login Type. This can be found in the DVR under setup. [Hover the cursor near the center bottom and a menu will pop-up. Click Settings and login. To access the DVR's IP, General > Network > Main. Media Port is default "9000." Enter your credentials and click Save.]
+
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%202.png)
+Figure 2: Network IP Address
+
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%203.jpg)
+Figure 3: Night Owl HD Application
 
 ##### You must be connected to the same local network as the Night Owl DVR.
 
