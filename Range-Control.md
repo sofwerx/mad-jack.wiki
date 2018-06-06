@@ -9,13 +9,16 @@ The placement of the cameras focuses on four of the six rooms and corridors:
 - The second room: Channel 2 Camera; Light/Temperature sensor
 - The second hallway: Channel 3 Camera; Nerf Gun
 - The third room: Channel 4 Camera; Manny Kin
-![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%201.png =250x250)
+
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%201.png)
+Figure 1: NightOwl System vantage points
 
 The surveillance feed (live and archive) can be best viewed by a number of methods.
 
 ### Android/iOS Device
 
-![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Application%20Download%20Android.jpg)
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl_Application_Download_Android_1_35.jpg)
+Figure 2: NightOwl Application Download for Android
 
 1. Search "Night Owl HD" and Install
 
@@ -23,11 +26,11 @@ The surveillance feed (live and archive) can be best viewed by a number of metho
 
 3. It is best installed under IP/Domain under Login Type. This can be found in the DVR under setup. [Hover the cursor near the center bottom and a menu will pop-up. Click Settings and login. To access the DVR's IP, General > Network > Main. Media Port is default "9000." Enter your credentials and click Save.]
 
-![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%202.png)
-Figure 2: Network IP Address
+![](https://github.com/sofwerx/mad-jack/blob/master/images/Screenshot_from_2018-06-06_11-38-51_50.png)
+Figure 3: Network IP Address
 
-![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%203.jpg)
-Figure 3: Night Owl HD Application
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl_Figure_3_30.jpg)
+Figure 4: Night Owl HD Application
 
 ##### You must be connected to the same local network as the Night Owl DVR.
 
@@ -37,10 +40,18 @@ Night Owl HD App has the capability of live view, saving video, and remote playb
 
 1. Go to: https://nightowlsp.zendesk.com/hc/en-us/articles/209508928-Remote-Viewing-PC-Software-Downloads
 
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%204.png)
+
+Figure 5: NightOwl Support Page
+
 2. Click and Save "Night Owl View (PC)" for Windows.
 *For Mac, please go to https://nightowlsp.zendesk.com/hc/en-us/articles/212897637-Remote-Viewing-MAC-Software-Downloads*
 
 3. Open the file and follow commands.
+
+![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%206%20Installing%20Night%20Owl%20on%20PC.png)
+
+Figure 6: Installing Night Owl on Windows PC
 
 3(a) Choose your directory
 
