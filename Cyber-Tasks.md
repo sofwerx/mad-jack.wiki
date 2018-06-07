@@ -29,7 +29,7 @@
 <a href="#14">access Safehouse AP through Web Interface</a>
 
 <A HREF="#15">Useful Linux Terminal Commands</a>
-<br><br></br>
+<hr>
 
 <a name="1">__Install the Network Tap:__</a>
 
@@ -42,8 +42,7 @@
 3. Run an ethernet cable from port C directly to the laptop.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="2">__Logon to Elasticsearch/Kibana:__</a>
 
@@ -58,8 +57,7 @@
 4. Enter password
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="3">__Check indexes:__</a>  
 
@@ -78,8 +76,7 @@
       - Absolute tab - input the desired time range.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="4">__Test Json Script (for searches, etc.):__</a>
 
@@ -90,8 +87,7 @@
 3. View results in right panel.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="5">__Check Index sizes:__</a>
 
@@ -102,8 +98,7 @@
 3. Scroll through list to see data on the indexes.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="6">__View the Dashboard:__</a>
 
@@ -112,8 +107,7 @@
 2. Navigate through the entries.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="7">__Watcher Configuration steps:__</a>
 
@@ -203,8 +197,7 @@
   <br><br>
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="8">__Execute a watcher automatically:__</a>
 
@@ -227,8 +220,7 @@
   <br><br>
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="9">__Execute a watcher manually:__</a>
 
@@ -247,8 +239,7 @@
 4. The watcher will execute immediately one time.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="10">__Edit a watcher:__</a>
 
@@ -268,8 +259,7 @@
 <br><br>
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="11">__Delete a watcher:__</a>
 
@@ -286,8 +276,7 @@
 <br><br>
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="12">__Check Alarms:__</a>
 
@@ -340,8 +329,7 @@
         <br><br><br><br><br><br>
 
   <a href="#top">back to top</a>
-
-  <br><br>
+  <hr>
 
 <a name="13">__SSH into the Safehouse AP__</a>
 
@@ -358,8 +346,7 @@
 4. Type the desired submenu (left column) to navigate through the options.
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="14">__Access Safehouse AP through Web interface__</a>
 
@@ -374,8 +361,7 @@
 5. Navigate through the menus (left hand side).
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
 
 <a name="15">__Useful Linux terminal commands__</a>
 
@@ -392,5 +378,4 @@
   <br><br>
 
 <a href="#top">back to top</a>
-
-<br><br>
+<hr>
