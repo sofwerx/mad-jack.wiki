@@ -4,7 +4,7 @@ The Console can be viewed on-site (connected to the network it is monitoring) an
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%201:%20Console%20view%20of%20Agent%20Detail%2C%20rangephone03.png)
 
-Figure 1: Console view of Agent Detail, rangephone03
+_Figure 1: Console view of Agent Detail, rangephone03_
 
 Figure 1 is a view of a device where a Agent software was pre-installed (as opposed to the device found on the network via auto-detect). Installing the Agent software onto a device will allow the Console to view more information like the device’s uptime (in seconds) or the current battery level. These identifiers are known as the device’s Modules.
 
@@ -16,15 +16,15 @@ To view this agent the controls are on the left toolbar: Agent > Views > Agent D
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%202%20Pandroid:%20PandoraFMS%20Agent%20Android%20Download.png)
 
-Figure 2: Pandora FMS Agent Android Download
+_Figure 2: Pandora FMS Agent Android Download_
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%203%20Android%20Device%20Software%20Version.png)
 
-Figure 3: Android Device Software Version 8.1.0; Google Pixel XL Phone
+_Figure 3: Android Device Software Version 8.1.0; Google Pixel XL Phone_
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%204%20Status%20and%20Setup%20Tabs.png)
 
-Figure 4: Status and Setup Tabs
+_Figure 4: Status and Setup Tabs_
 
 To install Pandroid: Pandora FMS Agent, access the Google Play Store > Search “Pandroid” > Install.
 
@@ -64,20 +64,22 @@ Step 3: Click "Keep"
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%206%20Keep%20or%20Discard%20Warning.png)
 
-Figure 6: Keep or Discard Warning
+_Figure 6: Keep or Discard Warning_
 
 Step 4: Install the Agent through __Eddy__.
 
 Step 5: Find the File ```pandora_agent.conf``` The Range directory for this file is ```home/etc/pandora```
 
+```
 $ cd home/etc/pandora/
 $ sudo vi pandora_agent.conf
+```
 
 When you enter the vim editor for pandora_agent.conf, there are a few formatting edits that need to be completed to connect to your Pandora FMS server. On workstation rangecontrol0, the server_ip needs to be inserted and the rand_name line needs to be deleted.
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%207%20The%20Correct%20Server%20IP%20Input.png)
 
-Figure 7: The correct ```server_ip``` is __input__
+_Figure 7: The correct_ ```server_ip``` is ```console.brangepandora.devwerx.org```
 
 With the blinking cursor, you should scroll down to ```server_ip``` and type ```i```. This will turn the cursor into edit mode. The Range's Pandora FMS Server connects to ```console.brangepandora.devwerx.org```
 
@@ -88,7 +90,7 @@ Scroll down further to:
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%208%20The%20Correct%20Output%20of%20the%20VIM%20Editor.png)
 
-Figure 8: The correct output of the vim editor for ```pandora_agent.conf```
+_Figure 8: The correct output of the vim editor for_ ```pandora_agent.conf```
 
 Press <esc> to exit delete mode.
 
@@ -99,12 +101,14 @@ Step 6: Next, you must enable the daemon to star the Pandora FMS agent. In the s
 $ sudo systemctl start pandora_agent_daemon.service
 $ sudo systemctl enable pandora_agent_daemon.service
 $ sudo systemctl status pandora_agent_daemon.service.
+```
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%209%20Enabling%20and%20starting%20the%20Pandora%20FMS%20daemon.png)
-Figure 9: Enabling and starting the Pandora FMS daemon.service
 
-```
+_Figure 9: Enabling and starting the Pandora FMS daemon.service_
+
 Step 7: The final command to verify a working Pandora FMS agent: 
+
 ```
 $ sudo tail -f /var/log/pandora/pandora_agent.log
 ```
@@ -112,7 +116,7 @@ $ sudo tail -f /var/log/pandora/pandora_agent.log
 The results will generate
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%2010%20Verification%20of%20Successful%20Installation.png)
 
-Figure 10: Verification of successful installation of Pandora FMS Agent
+_Figure 10: Verification of successful installation of Pandora FMS Agent_
 
 Conclusion: When completing these commands, the computer will now be conneccted to the Pandora FMS Server and you should be able to view the Agent Details in the Pandora FMS Console.
 
@@ -121,7 +125,7 @@ When the server is connected to the local network, the Pandora FMS Recon Server 
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%2011%20Pandora%20FMS%20Console%20view%20of%20Autodiscovered%20Agents.png)
 
-Figure 11: Pandora FMS Console view of Auto-discovered Agents identified by IP address
+_Figure 11: Pandora FMS Console view of Auto-discovered Agents identified by IP address_
 
 In the screenshot above, there are a number of unidentified IP addresses. These were recovered when the Recon Server scanned the local network to find unregistered Agents.
 **Note: 192.168.0.191 is identified to be in red status – meaning a number of things. This could mean that when the last scan was conducted, it appeared on the network; however, it is no longer connected. 192.168.0.254 is currently connected to the local network and data is being pulled to the Pandora FMS server. **
