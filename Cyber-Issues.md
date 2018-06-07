@@ -22,7 +22,7 @@ __Issue 3:__ AP syslog does not log web interface logon attempts.
 
 __Solution 3:__ Called the manufacturer (Arachnis) and they said that these events are not logged. They said that they will submit a request to potentially add this feature in the future.
 
-__Issue 4: Setinl Watcher menu options do not show in the Firefox browser.
+__Issue 4:__ Setinl Watcher menu options do not show in the Firefox browser.
 
 __Solution 4:__ Use the Chrome browser. All menu options will now show.
 
