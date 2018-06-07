@@ -1,7 +1,6 @@
 Pandora FMS was used in the Mad Jack's Range as a monitoring tool. Pandora FMS is an open-source software that can monitor a network -- routers, switches, and other wired or wireles connected devices. When monitoring a network, the Console (a user-friendly visual aide) can identify devices via auto-detect and name each by its IP address. 
 The Console can be viewed on-site (connected to the network it is monitoring) and remotely. Also, an devices – also known as Agents – can be viewed remotely from the Console. 
 
-
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Figure%201:%20Console%20view%20of%20Agent%20Detail%2C%20rangephone03.png)
 
 _Figure 1: Console view of Agent Detail, rangephone03_
@@ -9,6 +8,9 @@ _Figure 1: Console view of Agent Detail, rangephone03_
 Figure 1 is a view of a device where a Agent software was pre-installed (as opposed to the device found on the network via auto-detect). Installing the Agent software onto a device will allow the Console to view more information like the device’s uptime (in seconds) or the current battery level. These identifiers are known as the device’s Modules.
 
 To view this agent the controls are on the left toolbar: Agent > Views > Agent Detail. 
+
+***
+
 
 ## Installing Pandora FMS Agent on an Android Device
 
@@ -47,6 +49,8 @@ XML Buffer Size: This is default 256 and required only for the Enterprise Editio
 Mobile Server URL: This is default <hostname>/pandora_console/mobile.
 
 **Note: Pandroid will ask on initialization if the Systems Administrator would like to setup a password. This is necessary if you wish to regulate the data reported to Pandora FMS Server and Console.**
+
+***
 
 ## Installing Pandora FMS Agent on Linux Workstation
 
@@ -119,6 +123,8 @@ The results will generate
 _Figure 10: Verification of successful installation of Pandora FMS Agent_
 
 Conclusion: When completing these commands, the computer will now be conneccted to the Pandora FMS Server and you should be able to view the Agent Details in the Pandora FMS Console.
+
+***
 
 ## Autodiscovery
 When the server is connected to the local network, the Pandora FMS Recon Server (Recognition Server) has the ability to auto-detect new systems defined by their IP address. This scan can be set at any time interval. 
