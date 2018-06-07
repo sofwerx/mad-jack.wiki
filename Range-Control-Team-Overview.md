@@ -1,0 +1,1 @@
+The position sought to maintain and oversee production and execution of the Mad Jack's Range. Range Control is an excellent position as a bird's-eye view over all lanes of the Range. Tasks included video and network monitoring, inventory of IoT devices, and summation of the project-to-date.
