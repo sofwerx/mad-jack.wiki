@@ -2,12 +2,12 @@ This section will document the Physical lane of the Safe House project. These pa
 
 | Contents      |
 | ------------- |
-| [Software and Apps](#Software-and-App-Overview)     |
-| [System Requirements](#System-Requirements)      |
-| [Devices](#Safe-House-Devices) |
+| [Software and Apps](#software-and-apps)     |
+| [System Requirements](#system-requirements)      |
+| [Devices](#safe-house-devices) |
 
 ***
-# Software and App Overview
+#Software and Apps
 A goal for this project is to make as much use of open-source software as possible. While some proprietary applications and services proved necessary, a closer examination of equipment options could reduce the need for non-free software. Here are the applications and services used in the Safe House project. During the project, some of these applications run off a Docker container. This is not absolutely essential, but greatly facilitates software deployment.
 
 ## Domoticz
@@ -64,7 +64,7 @@ Kibana is a data visualization plugin for Elasticsearch. It's commonly deployed 
 
 From the perspective of the ISR lane, the safe house is intended to consist of affordable devices widely available on the consumer market. I'll divide the devices into two groups: security devices and smart devices. Wrapping up will be some considerations to keep in mind when choosing other devices for the safe house.
 ***
-# System Requirements
+#System Requirements
 ## Domoticz System Requirements
 Domoticz is a relatively lightweight application, and can even run reliably on mobile devices or single-board computers like a Raspberry Pi.
 The Domoticz  team recommends:
@@ -97,7 +97,7 @@ To give a better idea of hardware requirements, here are the specifications of t
 * GPU: NVIDIA Pascal, 256 CUDA cores
 * OS: Ubuntu 16.04 LTS
 ***
-# Safe House Devices
+#Safe House Devices
 ## Vstarcam C7837WIP Wireless IP Camera
 ![](http://www.eye4.so/FAQ/wp-content/uploads/2016/10/c37a.jpg)
 
