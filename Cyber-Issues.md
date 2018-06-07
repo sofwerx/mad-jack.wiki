@@ -47,3 +47,4 @@ This can be resolved by installing the following:
     b. Type "sudo yum install –y iproute"
 
 2. Install [PhantomJS](https://www.vultr.com/docs/how-to-install-phantomjs-on-ubuntu-16-04)
+<hr>
