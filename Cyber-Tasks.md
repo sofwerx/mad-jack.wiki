@@ -125,7 +125,7 @@
 
 4. In the General tab:
 
-  <img src='images/Watcher tab General.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Watcher tab General.png' ALIGN="left"/>
   <br><br><br><br>
 
   &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the watcher.
@@ -134,7 +134,7 @@
 
 5. In the Input tab:
 
-  <img src='images/Watcher tab Input.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Watcher tab Input.png' ALIGN="left"/>
   <br><br><br><br>
   &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the input section of the script (or alternatively select &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; one that was already created from the drop down menu).
 
@@ -142,7 +142,7 @@
 
 6. In the Condition tab:
 
-  <img src='images/Watcher tab Condition.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Watcher tab Condition.png' ALIGN="left"/>
   <br><br><br><br>
   &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the condition section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
 
@@ -150,7 +150,7 @@
 
 7. In the Transform tab:
 
-  <img src='images/Watcher tab Transform.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Watcher tab Transform.png' ALIGN="left"/>
   <br><br><br><br>
   &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the transform section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
 
@@ -158,7 +158,7 @@
 
 8. In the Actions tab:
 
- <img src='images/Watcher tab Actions.png' ALIGN="left"/>
+ <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Watcher tab Actions.png' ALIGN="left"/>
  <br><br><br><br>
   &nbsp; &nbsp; &nbsp; a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; button. Click yes in the pop-up window.
 
@@ -196,7 +196,7 @@
 
 9. Select the Raw tab to see the entire script at once.  
 
-  <img src='images/Watcher tab Raw.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Watcher tab Raw.png' ALIGN="left"/>
   <br><br><br><br>
   &nbsp; &nbsp; &nbsp; a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script
   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; from here, it is more preferable to use the tabs as described in steps 4 through 8.
@@ -213,17 +213,17 @@
 
 2. Go to the Watchers tab.
 
-  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Sentinl bar Watcher.png' ALIGN="left"/>
   <br><br><br>
 
 3. Enable the watcher by moving the slider button (under ACTIONS) to the right. The watcher will now automatically execute as scheduled in the script.  
 
-  <img src='images/watcher tool bar 4.png' width= 25% height=25% ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/watcher tool bar 4.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
 
 4. Moving the slider to the left will disable the watcher.
 
-  <img src='images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
 
 <a href="#top">back to top</a>
@@ -236,12 +236,12 @@
 
 2. Go to the Watchers tab.
 
-  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Sentinl bar Watcher.png' ALIGN="left"/>
   <br><br><br>
 
 3. Click the circle (under ACTIONS).  
 
-  <img src='images/watcher tool bar 2.png' width= 25% height=25% ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/watcher tool bar 2.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
 
 4. The watcher will execute immediately one time.
@@ -256,12 +256,12 @@
 
 2. Go to the __Watchers__ tab.
 
-  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Sentinl bar Watcher.png' ALIGN="left"/>
   <br><br><br>
 
 3. Click the three dots (under ACTIONS).
 
-  <img src='images/watcher tool bar 1.png' width= 25% height=25% ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/watcher tool bar 1.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
 
 4. Edit the script (see __Watcher Configuration Steps__).
@@ -277,12 +277,12 @@
 
 2. Go to the Watchers tab.
 
-  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Sentinl bar Watcher.png' ALIGN="left"/>
   <br><br><br>
 
 3. Click the trashcan (under ACTIONS). WARNING: This will permanently delete the watcher.
 
-   <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left" width= 25% height=25%/>
+   <img src='https://github.com/sofwerx/mad-jack/blob/master/images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left" width= 25% height=25%/>
 <br><br>
 
 <a href="#top">back to top</a>
@@ -295,47 +295,47 @@
 
 2. Go to the ALARMS tab.
 
-    <img src='images/Alarm List.jpg' ALIGN="left"/>
+    <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Alarm List.jpg' ALIGN="left"/>
     <br><br><br><br>
 
     a. Select an alarm from the list.
 
     b. Click the three dots to view the information and/or payload.
 
-      <img src='images/alarm tool bar - dots.png' width= 25% height=25% ALIGN="left"/>
+      <img src='https://github.com/sofwerx/mad-jack/blob/master/images/alarm tool bar - dots.png' width= 25% height=25% ALIGN="left"/>
       <br><br><br>
 
     c. Click the trashcan to delete the alarm.  
 
-      <img src='images/alarm tool bar - trash.png' width= 25% height=25% ALIGN="left"/>
+      <img src='https://github.com/sofwerx/mad-jack/blob/master/images/alarm tool bar - trash.png' width= 25% height=25% ALIGN="left"/>
       <br><br><br>
 
     NOTE: List will be empty if there are no alarms during the selected time-period.
 
-    <img src='images/No Alarms.png' ALIGN="left"/>
+    <img src='https://github.com/sofwerx/mad-jack/blob/master/images/No Alarms.png' ALIGN="left"/>
     <br><br><br>
     <br><br><br><br><br>
 3. Change the time-period:
 
     a. Click the clock icon/time-period in the upper right-hand corner.     
 
-    <img src='images/No Alarms.png' ALIGN="left"/>  
+    <img src='https://github.com/sofwerx/mad-jack/blob/master/images/No Alarms.png' ALIGN="left"/>  
     <br><br><br>
     <br><br><br><br><br>
     b. Choose one of the following options:
 
       - Quick tab - Select one of the time ranges from the list.
-        <img src='images/Time Range Quick.png' ALIGN="left"/>
+        <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Time Range Quick.png' ALIGN="left"/>
         <br><br><br><br><br><br><br><br><br><br>
 
       - Relative tab - input the desired time range.
 
-        <img src='images/Time Range Relative.png' ALIGN="left"/>
+        <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Time Range Relative.png' ALIGN="left"/>
         <br><br><br><br><br><br>
 
       - Absolute tab - input the desired time range.
 
-        <img src='images/Time Range Absolute.png' ALIGN="left"/>
+        <img src='https://github.com/sofwerx/mad-jack/blob/master/images/Time Range Absolute.png' ALIGN="left"/>
 
         <br><br><br><br><br><br>
 
@@ -383,12 +383,12 @@
 
 2. Type the following command to show all running docker processes:
 
-    <img src='images/docker ps -a.png' ALIGN="left"/>
+    <img src='https://github.com/sofwerx/mad-jack/blob/master/images/docker ps -a.png' ALIGN="left"/>
     <br><br>
 
 3. Type the following to shut down the laptop:
 
-  <img src='images/shutdown -r.png' ALIGN="left"/>
+  <img src='https://github.com/sofwerx/mad-jack/blob/master/images/shutdown -r.png' ALIGN="left"/>
   <br><br>
 
 <a href="#top">back to top</a>
