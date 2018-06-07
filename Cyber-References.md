@@ -1,44 +1,166 @@
+### <a name="#top">Watcher Scripts</a>
 
-## Resources
+<a href="#1">Safehouse AP: connected devices</a>
 
-#### Elasticsearch/Kibana:
+<a href="#2">Safehouse AP: ssh attempts</a>
 
-https://www.elastic.co/
+<a href="#3">Camera: connected devices</a>
 
-Install Instructions: https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html
 
-https://www.elastic.co/blog/analyzing-network-packets-with-wireshark-elasticsearch-and-kibana
+#### <a name="1">Safehouse AP: connected devices</a>
 
-https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluerange0.yml#L625-L658
+```JavaScript
+{
+  "search": {
+    "request": {
+      "index": [
+        "<logstash-{now/d}>"
+      ],
+      "body": {
+        "sort": [
+          {
+            "@timestamp": {
+              "order": "desc"
+            }
+          }
+        ],
+        "query": {
+          "bool": {
+            "must": [
+              {
+                "term": {
+                  "host": "192.168.0.21"
+                }
+              },
+              {
+                "match": {
+                  "message": "WPA"
+                }
+              },
+              {
+                "query_string": {
+                  "query": "message:\"10:f1:f2:85:90:63\" OR message:\"b4:f1:da:eb:51:2f\" OR message:\"b4:f1:da:ec:99:10\""
+                }
+              }
+            ],
+            "filter": [
+              {
+                "range": {
+                  "@timestamp": {
+                    "gte": "now-15s",
+                    "lt": "now"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+<a href="#top">back to top</a>
 
-https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluerange0.yml#L652
+#### <a name="2">Safehouse AP: ssh attempts</a>
 
-#### Wireshark:
+```JavaScript
+{
+  "search": {
+    "request": {
+      "index": [
+        "<logstash-{now/d}>"
+      ],
+      "body": {
+        "query": {
+          "bool": {
+            "must": [
+              {
+                "term": {
+                  "host": "192.168.0.21"
+                }
+              },
+              {
+                "match": {
+                  "message": "sshd"
+                }
+              }
+            ],
+            "filter": [
+              {
+                "range": {
+                  "@timestamp": {
+                    "gte": "now-5s",
+                    "lt": "now"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+<a href="#top">back to top</a>
 
-https://www.wireshark.org/
+####  <a name="3">Camera: connected devices</a>
 
-Install: https://www.linuxtechi.com/install-use-wireshark-debian-9-ubuntu/
-
-Implement privilege separation: https://jlospinoso.github.io/software/wireshark/networks/ubuntu/2015/02/11/configuring-wireshark-on-ubuntu-14.html
-
-https://github.com/sofwerx/es-tshark/
-
-#### Sentinl:
-
-https://github.com/sirensolutions/sentinl
-
-http://sentinl.readthedocs.io/en/latest/
-
-#### Network Tap (USR4503):
-
-Information: https://multi-link.net/products/network-taps/usr4503-101001000-copper-aggregation-tap/
-
-Manual: http://support.usr.com/support/4503/4503-files/4503-ig.pdf
-
-Datasheet: https://multi-link.net/wp-content/uploads/ML-USR4503-Network-Tap-Data-Sheet.pdf
-
-  Network Tap Resource: https://en.wikipedia.org/wiki/Network_tap
-
-#### PhantomJS
-
-Install instructions: https://www.vultr.com/docs/how-to-install-phantomjs-on-ubuntu-16-04
+```JavaScript
+{
+  "search": {
+    "request": {
+      "index": [
+        "<pcap-{now/d}>"
+      ],
+      "body": {
+        "query": {
+          "bool": {
+            "must": [
+              {
+                "match": {
+                  "layers.ip.ip_ip_dst": "192.168.0.164"
+                }
+              }
+            ],
+            "must_not": [
+              {
+                "match": {
+                  "layers.ip.ip_ip_src_host": "192.168.0.109"
+                }
+              },
+              {
+                "match": {
+                  "layers.arp.arp_arp_src_proto_ipv4": "192.168.0.109"
+                }
+              },
+              {
+                "match": {
+                  "layers.ip.ip_ip_src_host": "192.168.0.166"
+                }
+              },
+              {
+                "match": {
+                  "layers.arp.arp_arp_src_proto_ipv4": "192.168.0.166"
+                }
+              }
+            ],
+            "filter": [
+              {
+                "range": {
+                  "@timestamp": {
+                    "gte": "now-5s",
+                    "lt": "now"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+<a href="#top">back to top</a>
