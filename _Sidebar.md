@@ -6,6 +6,7 @@
 * [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Data-Science-Operation)
 ## Cyber
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Overview)
+  *[Hardware] (https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Hardware)
 * [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Installation)
 * [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Operation)
 ## RF
