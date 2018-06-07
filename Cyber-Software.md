@@ -55,4 +55,4 @@ The following five Watchers were created:
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Watcher_table.png)
 
-See [Appendix C](https://github.com/stevenserisky/mad-jack/wiki/Appendix-C) to view the watcher scripts
+See [Watcher Scripts](https://github.com/sofwerx/mad-jack/wiki/Cyber-Watcher-Scripts) to view the watcher scripts
