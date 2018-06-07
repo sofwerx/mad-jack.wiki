@@ -1,4 +1,3 @@
-# Physical Lane
 This section will document the Physical lane of the Safe House project. This wiki is still evolving, so please to check in frequently. Topics will include devices, hardware requirements, and device setup.
 
 These pages are intended for a general audience that might not be familiar with Linux and other software/services used in our project, so if you're already armed with that knowledge please feel free to breeze on through. Questions? Comments? We welcome all feedback at [blueteam.madjacks@gmail.com](blueteam.madjacks@gmail.com).
