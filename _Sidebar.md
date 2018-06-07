@@ -12,7 +12,7 @@
   * [Tasks (step by step)](https://github.com/sofwerx/mad-jack/wiki/Cyber-Tasks)
 * [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Operation)
   * [Issues](https://github.com/sofwerx/mad-jack/wiki/Cyber-Issues)
-  * [References](https://github.com/sofwerx/mad-jack/wiki/Cyber-References)
+  * [Watcher Scripts](https://github.com/sofwerx/mad-jack/wiki/Cyber-Watcher Scripts)
   * [Resources](https://github.com/sofwerx/mad-jack/wiki/Cyber-Resources)
 ## RF
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Overview)
