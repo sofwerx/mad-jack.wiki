@@ -1,6 +1,4 @@
-This section will document the Physical lane of the Safe House project. This wiki is still evolving, so please check in frequently. Topics will include devices, hardware requirements, and device setup.
-
-These pages are intended for a general audience that might not be familiar with Linux and other software/services used in our project, so if you're already armed with that knowledge please feel free to breeze on through. Questions? Comments? We welcome all feedback at [blueteam.madjacks@gmail.com](blueteam.madjacks@gmail.com).
+This section will document the Physical lane of the Safe House project. These pages are intended for a general audience that might not be familiar with Linux and other software/services used in our project, so if you're already armed with that knowledge please feel free to breeze on through. Questions? Comments? We welcome all feedback at [blueteam.madjacks@gmail.com](blueteam.madjacks@gmail.com).
 ***
 # Software and App Overview
 A goal for this project is to make as much use of open-source software as possible. While some proprietary applications and services proved necessary, a closer examination of equipment options could reduce the need for non-free software. Here are the applications and services used in the Safe House project. During the project, some of these applications run off a Docker container. This is not absolutely essential, but greatly facilitates software deployment.
