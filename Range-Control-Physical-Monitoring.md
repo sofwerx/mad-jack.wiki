@@ -12,14 +12,14 @@ The placement of the cameras focuses on four of the six rooms and corridors:
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%201.png)
 
-Figure 1: NightOwl System vantage points
-
-The surveillance feed (live and archive) can be best viewed by a number of methods.
+_Figure 1: NightOwl System vantage points_
 
 ### Android/iOS Device
+Night Owl HD App has the capability of live view, saving video, and remote playback.
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl_Application_Download_Android_1_35.jpg)
-Figure 2: NightOwl Application Download for Android
+
+_Figure 2: NightOwl Application Download for Android_
 
 1. Search "Night Owl HD" and Install
 
@@ -28,14 +28,15 @@ Figure 2: NightOwl Application Download for Android
 3. It is best installed under IP/Domain under Login Type. This can be found in the DVR under setup. [Hover the cursor near the center bottom and a menu will pop-up. Click Settings and login. To access the DVR's IP, General > Network > Main. Media Port is default "9000." Enter your credentials and click Save.]
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/Screenshot_from_2018-06-06_11-38-51_50.png)
-Figure 3: Network IP Address
+
+_Figure 3: Network IP Address_
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl_Figure_3_30.jpg)
-Figure 4: Night Owl HD Application
+
+_Figure 4: Night Owl HD Application_
 
 ##### You must be connected to the same local network as the Night Owl DVR.
 
-Night Owl HD App has the capability of live view, saving video, and remote playback.
 
 ### Microsoft Windows setup for remote access for Night Owl
 
@@ -43,7 +44,7 @@ Night Owl HD App has the capability of live view, saving video, and remote playb
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%204.png)
 
-Figure 5: NightOwl Support Page
+_Figure 5: NightOwl Support Page_
 
 2. Click and Save "Night Owl View (PC)" for Windows.
 *For Mac, please go to https://nightowlsp.zendesk.com/hc/en-us/articles/212897637-Remote-Viewing-MAC-Software-Downloads*
@@ -52,7 +53,7 @@ Figure 5: NightOwl Support Page
 
 ![](https://github.com/sofwerx/mad-jack/blob/master/images/NightOwl%20Figure%206%20Installing%20Night%20Owl%20on%20PC.png)
 
-Figure 6: Installing Night Owl on Windows PC
+_Figure 6: Installing Night Owl on Windows PC_
 
 3(a) Choose your directory
 
