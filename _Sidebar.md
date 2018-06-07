@@ -6,9 +6,14 @@
 * [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Data-Science-Operation)
 ## Cyber
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Overview)
-  * [Hardware](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Hardware)
 * [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Installation)
+  * [Hardware](https://github.com/sofwerx/mad-jack/wiki/Cyber-Hardware)
+  * [Software](https://github.com/sofwerx/mad-jack/wiki/Cyber-Software)
+  * [Tasks (step by step)](https://github.com/sofwerx/mad-jack/wiki/Cyber-Tasks)
 * [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Operation)
+  * [Issues](https://github.com/sofwerx/mad-jack/wiki/Cyber-Issues)
+  * [References](https://github.com/sofwerx/mad-jack/wiki/Cyber-References)
+  * [Resources](https://github.com/sofwerx/mad-jack/wiki/Cyber-Resources)
 ## RF
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Overview)
 * [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Installation)
