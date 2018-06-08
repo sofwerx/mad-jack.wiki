@@ -1,9 +1,7 @@
 # Blue Team
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Overview)
 ## Data Science
-* [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Data-Science-Overview)
-* [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Data-Science-Installation)
-* [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Data-Science-Operation)
+* [Overview](https://github.com/sofwerx/mad-jack/wiki/Algorithm-Overview)
 ## Cyber
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-Cyber-Overview)
 * Installation
