@@ -12,6 +12,7 @@ https://www.elastic.co/blog/analyzing-network-packets-with-wireshark-elasticsear
 https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluerange0.yml#L625-L658
 
 https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluerange0.yml#L652
+<hr>
 
 #### Wireshark:
 
@@ -22,12 +23,14 @@ Install: https://www.linuxtechi.com/install-use-wireshark-debian-9-ubuntu/
 Implement privilege separation: https://jlospinoso.github.io/software/wireshark/networks/ubuntu/2015/02/11/configuring-wireshark-on-ubuntu-14.html
 
 https://github.com/sofwerx/es-tshark/
+<hr>
 
 #### Sentinl:
 
 https://github.com/sirensolutions/sentinl
 
 http://sentinl.readthedocs.io/en/latest/
+<hr>
 
 #### Network Tap (USR4503):
 
@@ -37,8 +40,10 @@ Manual: http://support.usr.com/support/4503/4503-files/4503-ig.pdf
 
 Datasheet: https://multi-link.net/wp-content/uploads/ML-USR4503-Network-Tap-Data-Sheet.pdf
 
-  Network Tap Resource: https://en.wikipedia.org/wiki/Network_tap
+Network Tap Resource: https://en.wikipedia.org/wiki/Network_tap
+<hr>
 
 #### PhantomJS
 
 Install instructions: https://www.vultr.com/docs/how-to-install-phantomjs-on-ubuntu-16-04
+<hr>
