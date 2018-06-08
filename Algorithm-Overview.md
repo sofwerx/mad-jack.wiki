@@ -1,9 +1,4 @@
-
-
-# General
-
-## Safehouse Algorithm
-The safehouse algorithm was used to identify if the adversary was conducting attack behavior to the safehouse. The data sources used from elasticsearch was:
+The safehouse algorithm was used to identify if the adversary was conducting attack behavior to the safehouse. The data sources used from elasticsearch were:
 
 1. "ifttt"
 2. "persondetect"
@@ -16,7 +11,7 @@ The data was converted to a sequence of events and modeled to find a baseline be
 The models chosen is the apriori algorithm. This model was chosen for its robustness to outlier events and the capability to model a sequence of events. The algorithm was first introduced to assist in the feature reduction process. The next stage in this project is to validate multiple machine learning models.
 
 ### Note:
-This code and algorithm were used for Proof of Concept. Please do not deploy this code into a production environment. This model can be used as a baseline for the model selection and validation process.
+This code and algorithm were used for Proof of Concept. Please do not deploy this code into a production environment. This model can be used as a baseline for the model selection and validation process. You may visit the repo [here](https://github.com/sofwerx/safehouse-algorithm).
 
 # Code to Run
 
@@ -55,7 +50,6 @@ cd /home/david/Documents/safehouse-algorithm/prod
 ```
 python3 codetorun.py
 ```
-
 
 # Safehouse Data
 
