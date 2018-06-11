@@ -26,7 +26,7 @@
 
 <a href="#13">SSH into the Safehouse AP</a>
 
-<a href="#14">access Safehouse AP through Web Interface</a>
+<a href="#14">Access Safehouse AP through Web Interface</a>
 
 <A HREF="#15">Useful Linux Terminal Commands</a>
 <hr>
