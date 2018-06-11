@@ -336,7 +336,7 @@
 
 1. Open terminal window (keyboard shortcut: command t).
 
-2. Enter "ssh" followed by the username@IPaddress
+2. Enter "ssh" followed by the username@IPaddress (IP address of the Access Point)
 
       For example:
 
