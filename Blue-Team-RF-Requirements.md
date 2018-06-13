@@ -1,4 +1,4 @@
-## Hardware
+# Hardware
 ### SDR's
 * HackRF
   * Freq. Range (MHz) - 0.1 – 6000
@@ -34,7 +34,7 @@ Price(USD) - $28.50 USD
 
 This device can be implemented whenever a monitoring station is introduced into the system, where the activity can be tracked and recorded along all other data. 
 
-## Software
+# Software
 The monitoring system is able to handle a wide spectrum while analyzing and gathering RF data. This is mainly thanks to the open source software readily available online. Here you may find more information concerning the software used and its features and purpose. 
 
 ### Operating System
