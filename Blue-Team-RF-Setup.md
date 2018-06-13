@@ -25,4 +25,11 @@ With Docker configured, going within the directory of the cloned repository for 
 
 ### GammaRF
 
+To install GammaRF and all its needed libraries redirecting to the page of [GammaRF](https://github.com/sofwerx/es-gammarf) where its configured to work with ElasticSearch. 
+
+After you clone the repository, in place of `GAMMARF_ELASTICSEARCH_URL` write the URL for your database server, in the `GAMMARF_ELASTICSEARCH_USERNAME` write the login (if set), and in `GAMMARF_ELASTICSEARCH _PASSWORD` write the password (if set), for that new gammarf_connecter.py file. With that GammaRF should be prepared once more to update the modules used, and working without any issues.
+
+Next, after you edit the .env file, you would repeat the process presented in ElasticSearch tab and direct your terminal to the directory of the repository and execute the `docker-compose up`.
+
 ### GPSD
+
