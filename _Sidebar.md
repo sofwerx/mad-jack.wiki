@@ -14,8 +14,12 @@
   * [Resources](https://github.com/sofwerx/mad-jack/wiki/Cyber-Resources)
 ## RF
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Overview)
-* [Installation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Installation)
-* [Operation](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Operation)
+* Installation
+  * [Requirements](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Requirements)
+  * [Setup](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Setup)
+* Operation
+  * [Initialization](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Initialization)
+  * [Testing](https://github.com/sofwerx/mad-jack/wiki/Blue-Team-RF-Testing)
 ## Physical
 * [Overview](https://github.com/sofwerx/mad-jack/wiki/Physical-Lane-Overview)
 * [Installation](https://github.com/sofwerx/mad-jack/wiki/Setup)
