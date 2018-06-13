@@ -33,3 +33,4 @@ Next, after you edit the .env file, you would repeat the process presented in El
 
 ### GPSD
 
+The location configuration for the GPS software and GPSD can be found through the following [repository](https://github.com/sofwerx/docker-gpsd). Repeating the docker-compose command is relatively similar for this setup as well. After its initialized its signal will be automatically be accessed through Docker by GammaRF.
