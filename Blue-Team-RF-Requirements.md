@@ -46,8 +46,8 @@ Docker serves as an alternative environment which provides support for software 
 ### ElasticSearch
 Database is a vital part of any data analysis system. In the case of RF data a database system comes into play in organizing and categorizing the data through live recording of interesting frequencies from a given spectrum. This will allow to refer back to and view any possible issues and problems with anything related to the RF signal recorded. 
 
-### GPRS
-Location and physical placement from where the signal is recorded is a vital part in understanding the source and signal activity. By allocating a designated location through latitude and longitude or through a GPS module attached to a system you may be able to generate a better idea of how a system operates. GPRS will the be a software controller of any attached devices to the system and will allow for proper and timely collection of relevant location data relative to the RF signal gathered. 
+### GPSD
+Location and physical placement from where the signal is recorded is a vital part in understanding the source and signal activity. By allocating a designated location through latitude and longitude or through a GPS module attached to a system you may be able to generate a better idea of how a system operates. GPSD will the be a software controller of any attached devices to the system and will allow for proper and timely collection of relevant location data relative to the RF signal gathered. 
  
 ### GammaRF
 RF data gathering software is the most vital component to the whole project. This software needs to provide, power, frequency, location, and time data concerning the area the hardware is deployed. GammaRF offers all of that,  through a easy to navigate terminal interface, docker compatible setup, and database implementable output GammaRF provides a perfect environment for incorporated a clean interface that controls SDR's and the data that they collect.   
