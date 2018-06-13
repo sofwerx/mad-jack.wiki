@@ -18,9 +18,10 @@ Following the steps regarded within the provided guide will familiarize you with
 # Docker Images and Containers
 ### ElasticSearch
 
-This would most efficiently be set through Docker and the following ElasticSeach [build](https://github.com/sofwerx/docker-elastic) 
+This would most efficiently be set through Docker and the following ElasticSeach [build](https://github.com/sofwerx/docker-elastic).
 
-With Docker configured, going within the directory of the cloned repository for the ElasticSeach build and executing `docker-compose up` in terminal. To test you can check the following [link](http://localhost:5601/app/kibana#/home?_g=()) for activity. To establish the input link to attach to the connector module in GammaRF you need the Local IP of the device hosting the database within the monitored network, followed by the index you wish the data to be labeled under and the subindex (Example `http://192.168.0.129:9200/gammarf/asdf`).
+With Docker configured, going within the directory of the cloned repository for the ElasticSeach build and executing `docker-compose up` in terminal. To test you can check the following [link](http://localhost:5601/app/kibana#/home?_g=()) for activity. To establish the input link to attach to the connector module in GammaRF you need the Local IP of the device hosting the database within the monitored network, followed by the index you wish the data to be labeled under and the subindex. 
+(Example `http://192.168.0.129:9200/gammarf/asdf`).
 
 ### GammaRF
 
