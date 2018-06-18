@@ -6,4 +6,4 @@ After all the components are installed and configured as per the instructions li
 * Next we need to enter the said container and view the running process which will allow you to edit and configure GammaRF to your needs. This is done by the following two commands:
 `docker exec -ti gammarf bash`
 
-`screen -x`
+   `screen -x`
