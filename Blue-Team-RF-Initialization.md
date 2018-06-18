@@ -4,5 +4,6 @@ After all the components are installed and configured as per the instructions li
 * Once the machine is accessed, the first step is identifying the right container (which would be running GammaRF) by running `docker ps`. Through using that command you are presented with a list of all the container and their list of information. 
 * Copying the container ID of the one described as GammaRF is the next step. 
 * Next we need to enter the said container and view the running process which will allow you to edit and configure GammaRF to your needs. This is done by the following two commands:
-`docker exec -ti gammarf bash
-screen -x`
+`docker exec -ti gammarf bash`
+
+`screen -x`
