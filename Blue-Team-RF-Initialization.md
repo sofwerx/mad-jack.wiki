@@ -17,3 +17,5 @@ Navigating a program like GammaRF is relatively simple. You have three main oper
 
 There are more option from the list that can help you find more information about the current devices or the location that is monitored, which may be viewed by writing the `help` command. All devices connected and discovered by the program are listed numerically and view through the `devs` command. 
 
+### Navigating the Database
+To identify any anomalies you may either compose a simple script to filter all the data from database and provide a indicator when a certain threshold of hits are recorded to indicate a jamming attack or manually brows the database and identify discrepancies among the data itself. This is done through accessing the web interface of ElasticSearch, Kibana, and organizing the data in a digestible format. To do that refer to the testing link provided in the installation for ElasticSearch. 
