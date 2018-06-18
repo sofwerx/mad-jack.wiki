@@ -8,6 +8,8 @@ After all the components are installed and configured as per the instructions li
 
    `screen -x`
 
+![](https://github.com/peteIS/mad-jack/blob/master/initialization.png?raw=true)
+
 ### Navigating GammaRF
 
 Navigating a program like GammaRF is relatively simple. You have three main operations that need to be exectuded to properly start gathering RF data. 
@@ -23,3 +25,5 @@ There are more option from the list that can help you find more information abou
 
 ### Navigating the Database
 To identify any anomalies you may either compose a simple script to filter all the data from database and provide a indicator when a certain threshold of hits are recorded to indicate a jamming attack or manually brows the database and identify discrepancies among the data itself. This is done through accessing the web interface of ElasticSearch, Kibana, and organizing the data in a digestible format. To do that refer to the testing link provided in the installation for ElasticSearch. 
+
+![](https://github.com/peteIS/mad-jack/blob/master/Database.png?raw=true)
